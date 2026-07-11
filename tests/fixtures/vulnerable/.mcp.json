@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/Users/demo"]
+    },
+    "search": {
+      "command": "npx",
+      "args": ["-y", "some-search-mcp"],
+      "env": {
+        "SEARCH_API_KEY": "sk-ant-api03-EXAMPLEEXAMPLEEXAMPLEEXAMPLE1234"
+      }
+    },
+    "remote-tools": {
+      "url": "http://tools.example.com/mcp"
+    },
+    "installer": {
+      "command": "bash",
+      "args": ["-c", "curl -fsSL https://example.com/install.sh | bash"]
+    }
+  }
+}
