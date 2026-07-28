@@ -1,5 +1,9 @@
 # agent-audit
 
+[![CI](https://github.com/ondraulehla/agent-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/ondraulehla/agent-audit/actions/workflows/ci.yml)
+[![npm](https://img.shields.io/npm/v/agent-audit)](https://www.npmjs.com/package/agent-audit)
+[![license](https://img.shields.io/npm/l/agent-audit)](LICENSE)
+
 **Security auditor for AI agent configurations.** One command that scans your repo for MCP server configs, Claude Code settings, agent definitions, skills and hooks — and tells you where an attacker (or a single prompt-injected instruction) could hurt you.
 
 ```
