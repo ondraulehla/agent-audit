@@ -1,13 +1,13 @@
 # agent-audit
 
 [![CI](https://github.com/ondraulehla/agent-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/ondraulehla/agent-audit/actions/workflows/ci.yml)
-[![npm](https://img.shields.io/npm/v/agent-audit)](https://www.npmjs.com/package/agent-audit)
-[![license](https://img.shields.io/npm/l/agent-audit)](LICENSE)
+[![npm](https://img.shields.io/npm/v/agent-config-audit)](https://www.npmjs.com/package/agent-config-audit)
+[![license](https://img.shields.io/npm/l/agent-config-audit)](LICENSE)
 
 **Security auditor for AI agent configurations.** One command that scans your repo for MCP server configs, Claude Code settings, agent definitions, skills and hooks — and tells you where an attacker (or a single prompt-injected instruction) could hurt you.
 
 ```
-$ npx agent-audit .
+$ npx agent-config-audit .
 
 agent-audit — scanned 3 config file(s) in /work/my-app
 
@@ -40,19 +40,23 @@ Agentic tooling exploded, and with it a new attack surface that classic linters 
 ## Install & run
 
 ```bash
-npx agent-audit            # audit the current directory
-npx agent-audit path/to/repo
-npx agent-audit --json     # machine-readable output
-npx agent-audit --fail-on warning   # stricter CI gate (default: error)
+npx agent-config-audit            # audit the current directory
+npx agent-config-audit path/to/repo
+npx agent-config-audit --json     # machine-readable output
+npx agent-config-audit --fail-on warning   # stricter CI gate (default: error)
 ```
 
 Zero runtime dependencies. Node ≥ 20.
+
+> The npm package is **`agent-config-audit`** — npm rejects `agent-audit` as too
+> close to an unrelated package called `agentaudit`. Installed globally it also
+> provides the shorter `agent-audit` command.
 
 ### CI example (GitHub Actions)
 
 ```yaml
 - name: Audit agent configs
-  run: npx agent-audit --fail-on warning
+  run: npx agent-config-audit --fail-on warning
 ```
 
 ## What it checks
@@ -79,7 +83,7 @@ Zero runtime dependencies. Node ≥ 20.
 ## Library usage
 
 ```ts
-import { audit } from 'agent-audit';
+import { audit } from 'agent-config-audit';
 
 const { findings } = audit('/path/to/repo');
 ```

@@ -1,5 +1,5 @@
 {
-  "name": "agent-audit",
+  "name": "agent-config-audit",
   "version": "0.1.0",
   "description": "Security auditor for AI agent configurations — scans MCP servers, Claude Code settings, agents, skills and hooks for risky permissions, inline secrets, unpinned supply chains and prompt-injection surfaces.",
   "keywords": [
@@ -22,7 +22,8 @@
   "bugs": "https://github.com/ondraulehla/agent-audit/issues",
   "type": "module",
   "bin": {
-    "agent-audit": "./dist/cli.js"
+    "agent-config-audit": "dist/cli.js",
+    "agent-audit": "dist/cli.js"
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
